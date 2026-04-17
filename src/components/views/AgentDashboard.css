@@ -1,0 +1,85 @@
+.agent-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.agent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.agent-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-small {
+  text-align: right;
+}
+
+.stat-small .val {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.stat-small .lbl {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.verification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.verification-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.farmer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.farmer-info h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.farmer-data {
+  text-align: right;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.verification-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.02);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.liveness-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+}
